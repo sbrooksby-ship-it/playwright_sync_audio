@@ -1,0 +1,5 @@
+token.pickle
+client_secret.json
+service_account.json
+*.wav
+__pycache__/
