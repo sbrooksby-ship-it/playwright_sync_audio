@@ -2,8 +2,8 @@ name: Hourly Five9 Audio Extraction
 
 on:
   schedule:
-    # Runs automatically at minute 0 of every hour
-    - cron: '0 * * * *'
+    # Runs at minute 23 of every hour (e.g., 1:23, 2:23, 3:23)
+    - cron: '23 * * * *'
   workflow_dispatch: # Allows manual trigger from GitHub UI
 
 jobs:
